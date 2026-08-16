@@ -1,0 +1,28 @@
+{
+  "name": "ragdemo",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "@google/genai": "^2.17.1",
+    "@langchain/community": "^1.1.29",
+    "@langchain/core": "^1.2.7",
+    "@langchain/textsplitters": "^1.0.1",
+    "@mozilla/readability": "^0.6.0",
+    "chromadb": "^3.5.0",
+    "cors": "^2.8.6",
+    "dotenv": "^16.6.1",
+    "express": "^5.2.1",
+    "jsdom": "^29.1.1",
+    "p-limit": "^7.3.1",
+    "pdf-parse": "^2.4.5",
+    "puppeteer": "^25.7.0",
+    "server-only": "^0.0.1"
+  }
+}
